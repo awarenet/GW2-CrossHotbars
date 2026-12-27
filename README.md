@@ -30,7 +30,7 @@ If the controller sends the wrong actions, export your bindings from **Guild War
 Nexus alone is enough for controller bindings, hotbars, skill icons and cooldowns.
 
 - **RealTime API (RTAPI)** lets CrossHotbar detect the character selection screen and enable controller cursor controls there. It also reports whether Action Camera is active, so CrossHotbar can tell when to toggle it as you enter or leave Cursor Mode. For personal skill-cast diagnostics, turn on **Debug → Enable RTAPI observations** in CrossHotbar options. [RealTime API](https://raidcore.gg/gw2/addons/rtapi)
-- **Unofficial Extras (requires ArcDPS)** can pass live Guild Wars 2 keybind updates to Nexus. CrossHotbar uses those bindings to send actions from your controller. You can also import your Guild Wars 2 bindings into Nexus manually using the steps above. [Unofficial Extras](https://raidcore.gg/gw2/addons/168)
+- **Unofficial Extras (requires ArcDPS)** can pass live Guild Wars 2 keybind updates to Nexus, this avoids the need to manually export GW2 bindings and importing them into nexus. [Unofficial Extras](https://raidcore.gg/gw2/addons/168)
 
 ## Update or uninstall
 
