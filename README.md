@@ -10,6 +10,15 @@ Controller support for Guild Wars 2 with configurable hotbars, live skill icons 
 
 You’ll need a working Nexus installation. The Nexus setup guide covers Windows, Linux and Steam Deck. [Nexus installation guide](https://raidcore.gg/gw2/guides/tools/nexus/installation)
 
+### Required addons
+
+Install and enable these before loading CrossHotbar.
+
+- **RealTime API (RTAPI)** reports the character selection screen and Action Camera state to CrossHotbar. This lets the controller work on character selection and lets CrossHotbar switch between aiming and cursor control. Install it from the Nexus addon library. [RealTime API](https://raidcore.gg/gw2/addons/rtapi)
+- **ArcDPS and Unofficial Extras** provide live Guild Wars 2 keybind updates to Nexus so CrossHotbar can send the correct key for each controller action. Install ArcDPS through Nexus and load Unofficial Extras as an ArcDPS extension. [ArcDPS installation](https://raidcore.gg/gw2/guides/tools/arcdps/installation) · [Unofficial Extras](https://raidcore.gg/gw2/addons/168)
+
+### Install CrossHotbar
+
 1. Download `gw2_crosshotbar.dll` from the **Assets** section of a [release](../../releases). GitHub’s **Source code** archives contain the public repository files at that release tag.
 2. Close Guild Wars 2 and open its installation folder. Look for `Gw2-64.exe`. On Steam, right-click Guild Wars 2 in your library and choose **Manage → Browse local files**.
 3. Copy `gw2_crosshotbar.dll` into the `addons` folder next to `Gw2-64.exe`. Create the folder if needed.
@@ -23,14 +32,7 @@ You’ll need a working Nexus installation. The Nexus setup guide covers Windows
 
 4. Launch Guild Wars 2. Press **Ctrl+O**, go to **Addons → Installed**, and select **Load** for **GW2 CrossHotbar** if it’s disabled. Connect your controller and log in to a character to check that the hotbar appears.
 
-If the controller sends the wrong actions, export your bindings from **Guild Wars 2 → Options → Control Options**, then import that file under **Nexus → Keybinds → Guild Wars 2**. The [configuration guide](CONFIGURATION.md) covers controller setup, remapping, Quick Use wheels and HUD layout.
-
-### Optional addons
-
-Nexus alone is enough for controller bindings, hotbars, skill icons and cooldowns.
-
-- **RealTime API (RTAPI)** lets CrossHotbar detect the character selection screen and enable controller cursor controls there. It also reports whether Action Camera is active, so CrossHotbar can tell when to toggle it as you enter or leave Cursor Mode. For personal skill-cast diagnostics, turn on **Debug → Enable RTAPI observations** in CrossHotbar options. [RealTime API](https://raidcore.gg/gw2/addons/rtapi)
-- **Unofficial Extras (requires ArcDPS)** can pass live Guild Wars 2 keybind updates to Nexus, this avoids the need to manually export GW2 bindings and importing them into nexus. [Unofficial Extras](https://raidcore.gg/gw2/addons/168)
+Set your keyboard bindings in **Guild Wars 2 → Options → Control Options**. With ArcDPS and Unofficial Extras loaded, Nexus receives those changes automatically. The [configuration guide](CONFIGURATION.md) covers controller setup, remapping, Quick Use wheels and HUD layout.
 
 ## Update or uninstall
 
