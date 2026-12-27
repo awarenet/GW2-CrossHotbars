@@ -22,8 +22,11 @@ On the default profile, **RT + A / R2 + Cross** uses Weapon 1, **A / Cross** on 
 
 ## Set up a Quick Use wheel
 
+Quick use wheels can be setup to provide a radial menu of any action.
+You can set as many up as you please and bind them to a button on the gamepad
+
 1. Open **Edit bindings → Quick Use wheel**. Choose **Menu** or **Mounts** with **Select Wheel**, or select **Add wheel** and enter a **Wheel Name**.
-2. Select a segment and choose an action. Use **Add segment** or **Remove segment** to change the wheel. Each wheel has at least one segment. Use **Quick Use wheel size** to resize all wheels.
+2. Select a segment and choose an action. Use **Add segment** or **Remove segment** to change the wheel. Use **Quick Use wheel size** to resize all wheels.
 3. Return to **Crossbars**, select a button slot, and choose the named wheel from the **Quick Use wheels** action group. Select **Save bindings**. Deleting a wheel clears the button slots that referenced it across all profiles.
 
 Hold the assigned button to open the wheel. Aim with the right stick or cycle with D-pad left/right, then release the assigned button to activate the highlighted action once. Press **B / Circle** or an available bumper to cancel. Use a crossbar slot for actions you need to hold down.
