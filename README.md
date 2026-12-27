@@ -4,6 +4,10 @@ Controller support for Guild Wars 2 with configurable hotbars, live skill icons 
 
 [Download the DLL](../../releases) · [Configuration guide](CONFIGURATION.md)
 
+## State
+This has been tested using proton on a PC with an xbox like controller.
+Testing on a steam deck is on the roadmap.
+
 ## Install
 
 **Memory Access (legacy Tier 2).** CrossHotbar reads Guild Wars 2 client memory to display your equipped skills and cooldowns and support controller navigation of native menus. Optional HUD settings can also move or hide native UI elements. [Raidcore Addon Policy](https://raidcore.gg/gw2/addon-policy)
