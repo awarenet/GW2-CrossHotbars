@@ -1,4 +1,4 @@
-# GW2 CrossHotbar [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C7K52D88SR)
+# GW2 CrossHotbar 
 
 Controller support for Guild Wars 2 with configurable hotbars, live skill icons and cooldowns, and radial menus for mounts and other shortcuts.
 
